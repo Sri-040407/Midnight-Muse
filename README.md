@@ -1,2 +1,2 @@
-# Midnight-Muse
-Modern blog platform with comments built using HTML, CSS, and JavaScript. Features include creating, editing, and deleting blog posts, interactive comment sections, responsive design, smooth animations, and elegant UI. Designed for content sharing and user engagement. Created by T. Sridevi.
+# E-commerce
+Aesthetic e-commerce shopping store built with HTML, CSS, and JavaScript featuring a modern lavender and purple-themed UI. Includes product catalog, add-to-cart functionality, responsive design, smooth animations, and elegant user experience. Designed and developed by T. Sridevi

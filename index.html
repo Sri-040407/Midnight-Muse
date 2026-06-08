@@ -1,0 +1,433 @@
+<<<<<<< HEAD
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Midnight Muse</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="page-glow"></div>
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-mark"></div>
+                <div>
+                    <span class="brand-name">Midnight Muse</span>
+                    <span class="brand-subtitle">Premium Blog Platform</span>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#blogs">Blogs</a>
+                <a href="#create">Create Post</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button type="button" class="nav-toggle" aria-label="Open navigation">☰</button>
+        </header>
+
+        <main>
+            <section class="hero" id="home">
+                <div class="hero-copy">
+                    <p class="eyebrow">Welcome to Midnight Muse</p>
+                    <h1>Crafting elegant stories beneath the midnight sky.</h1>
+                    <p class="hero-text">A premium, modern blog platform to create, manage, and inspire with every post.</p>
+                    <div class="hero-actions">
+                        <button type="button" class="btn primary-btn" id="openCreateBtn">Create Post</button>
+                        <a class="btn secondary-btn" href="#blogs">Browse Blogs</a>
+                    </div>
+                </div>
+                <div class="hero-panel glass-card">
+                    <div class="stats-card">
+                        <div>
+                            <p>Featured Stories</p>
+                            <h2 id="featuredCount">0</h2>
+                        </div>
+                        <div>
+                            <p>Comments</p>
+                            <h2 id="commentCount">0</h2>
+                        </div>
+                    </div>
+                    <div class="quick-search">
+                        <label for="searchInput">Search posts</label>
+                        <div class="search-box">
+                            <input id="searchInput" type="search" placeholder="Search posts..." />
+                            <button type="button" id="searchBtn">Search</button>
+                        </div>
+                    </div>
+                    <div class="category-list">
+                        <button type="button" class="category-pill active" data-category="All">All</button>
+                        <button type="button" class="category-pill" data-category="Design">Design</button>
+                        <button type="button" class="category-pill" data-category="Technology">Technology</button>
+                        <button type="button" class="category-pill" data-category="Creativity">Creativity</button>
+                        <button type="button" class="category-pill" data-category="Inspiration">Inspiration</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="featured-section" id="blogs">
+                <div class="section-header">
+                    <div>
+                        <p class="eyebrow">Featured Posts</p>
+                        <h2>Latest from Midnight Muse</h2>
+                    </div>
+                    <div class="header-actions">
+                        <button type="button" class="btn subtle-btn" id="refreshBtn">Refresh Feed</button>
+                        <button type="button" class="btn primary-btn" id="openCreateBtn2">New Post</button>
+                    </div>
+                </div>
+                <div class="posts-grid" id="postsGrid"></div>
+            </section>
+
+            <section class="create-section" id="create">
+                <div class="glass-card create-panel">
+                    <div>
+                        <p class="eyebrow">Create Your Story</p>
+                        <h2>New post in one smooth flow.</h2>
+                        <p>Use the form to publish fresh content instantly. All data is saved locally.</p>
+                    </div>
+                    <form id="postForm" class="post-form">
+                        <div class="field-group">
+                            <label for="titleInput">Title</label>
+                            <input id="titleInput" type="text" placeholder="Post title" required />
+                        </div>
+                        <div class="field-group">
+                            <label for="categoryInput">Category</label>
+                            <select id="categoryInput">
+                                <option>Design</option>
+                                <option>Technology</option>
+                                <option>Creativity</option>
+                                <option>Inspiration</option>
+                                <option>Lifestyle</option>
+                            </select>
+                        </div>
+                        <div class="field-group">
+                            <label for="contentInput">Content</label>
+                            <textarea id="contentInput" rows="8" placeholder="Write your blog post here..." required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn primary-btn" type="submit">Publish Post</button>
+                            <button class="btn subtle-btn" type="button" id="clearBtn">Clear</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <section class="about-contact-wrapper">
+                <section class="about-section" id="about">
+                    <div class="glass-card about-card">
+                        <p class="eyebrow">About the Creator</p>
+                        <h2>T. Sridevi</h2>
+                        <p>
+                            Passionate about Full Stack Development, web technologies, and elegant UI experiences. Midnight Muse merges creativity
+                            with clean design and intuitive blog publishing.
+                        </p>
+                        <div class="about-details">
+                            <div>
+                                <span>Expertise</span>
+                                <p>Web development, UI design, modern JavaScript</p>
+                            </div>
+                            <div>
+                                <span>Focus</span>
+                                <p>Creative storytelling through polished digital experiences</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="contact-section" id="contact">
+                    <div class="glass-card contact-card">
+                        <p class="eyebrow">Contact</p>
+                        <h2>Get in touch</h2>
+                        <p>Connect for collaboration, design ideas, or technical storytelling.</p>
+                        <div class="contact-list">
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:tsridevi@example.com">tsridevi@example.com</a>
+                            </div>
+                            <div>
+                                <span>LinkedIn</span>
+                                <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">linkedin.com/in/tsridevi</a>
+                            </div>
+                            <div>
+                                <span>GitHub</span>
+                                <a href="https://github.com" target="_blank" rel="noreferrer">github.com/tsridevi</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </main>
+
+        <footer class="page-footer">
+            <p>Designed and Developed by T. Sridevi</p>
+            <p>Midnight Muse © 2026</p>
+        </footer>
+
+        <div class="modal-overlay hidden" id="modalOverlay">
+            <div class="modal-card glass-card" id="postModal">
+                <div class="modal-header">
+                    <h3 id="modalHeading">Create Post</h3>
+                    <button class="close-modal" id="closeModal">×</button>
+                </div>
+                <form id="modalForm" class="post-form">
+                    <div class="field-group">
+                        <label for="modalTitle">Title</label>
+                        <input id="modalTitle" type="text" required />
+                    </div>
+                    <div class="field-group">
+                        <label for="modalCategory">Category</label>
+                        <select id="modalCategory">
+                            <option>Design</option>
+                            <option>Technology</option>
+                            <option>Creativity</option>
+                            <option>Inspiration</option>
+                            <option>Lifestyle</option>
+                        </select>
+                    </div>
+                    <div class="field-group">
+                        <label for="modalContent">Content</label>
+                        <textarea id="modalContent" rows="7" required></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn primary-btn" type="submit">Save Changes</button>
+                        <button class="btn subtle-btn" type="button" id="cancelModal">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
+=======
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Lavender Luxe</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="page-shell">
+            <header class="topbar">
+                <div class="brand">
+                    <span class="logo-dot"></span>
+                    <div>
+                        <p class="eyebrow">Lavender Luxe</p>
+                        <h1>Luxury shopping in lavender tones</h1>
+                    </div>
+                </div>
+                <nav id="navbar" class="navbar">
+                    <a href="#home">Home</a>
+                    <a href="#shop">Shop</a>
+                    <a href="#categories">Categories</a>
+                    <a href="#checkout">Checkout</a>
+                    <a href="#contact">Contact</a>
+                    <button id="cartButton" class="cart-btn" aria-label="Open cart">
+                        <span class="cart-icon">🛍️</span>
+                        <span id="cartCount" class="cart-count">0</span>
+                    </button>
+                </nav>
+            </header>
+
+            <main>
+                <section id="home" class="hero-section">
+                    <div class="hero-bg"></div>
+                    <div class="hero-content glass-card fade-in-up">
+                        <div class="hero-copy">
+                            <p class="eyebrow">Feminine. Elegant. Premium.</p>
+                            <h2>Discover the art of shopping in lavender luxury</h2>
+                            <p>Curated products for a modern lifestyle with soft gradients, glassmorphism, and refined details.</p>
+                            <div class="hero-actions">
+                                <a href="#shop" class="button primary">Shop Now</a>
+                                <a href="#contact" class="button secondary">Talk to Us</a>
+                            </div>
+                        </div>
+                        <div class="hero-preview">
+                            <div class="preview-card">
+                                <div class="preview-tag">New</div>
+                                <img
+                                    src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=600&q=80"
+                                    alt="Elegant bag"
+                                />
+                                <div>
+                                    <p class="product-title">Soft Velvet Tote</p>
+                                    <p class="product-price">$68</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-dot dot-1"></div>
+                    <div class="floating-dot dot-2"></div>
+                    <div class="floating-dot dot-3"></div>
+                </section>
+
+                <section id="categories" class="categories-section">
+                    <div class="section-heading fade-in-up">
+                        <p class="eyebrow">Shop by category</p>
+                        <h3>Elegant products for every corner of your life</h3>
+                    </div>
+                    <div class="categories-grid">
+                        <article class="glass-card category-card fade-in-up">
+                            <h4>Fashion</h4>
+                            <p>Satin textures, runway-ready silhouettes, and chic wardrobe pieces.</p>
+                        </article>
+                        <article class="glass-card category-card fade-in-up">
+                            <h4>Accessories</h4>
+                            <p>Jewelry, bags, and elevated essentials for signature styling.</p>
+                        </article>
+                        <article class="glass-card category-card fade-in-up">
+                            <h4>Beauty Products</h4>
+                            <p>Luxurious skincare, makeup, and self-care must-haves.</p>
+                        </article>
+                        <article class="glass-card category-card fade-in-up">
+                            <h4>Home Decor</h4>
+                            <p>Soft accents, scented candles, and dreamy decor for calm spaces.</p>
+                        </article>
+                    </div>
+                </section>
+
+                <section id="shop" class="products-section">
+                    <div class="section-heading fade-in-up">
+                        <p class="eyebrow">Featured collection</p>
+                        <h3>Premium choices with an aesthetic touch</h3>
+                    </div>
+                    <div id="productsGrid" class="products-grid"></div>
+                </section>
+
+                <section id="checkout" class="checkout-section">
+                    <div class="section-heading fade-in-up">
+                        <p class="eyebrow">Seamless checkout</p>
+                        <h3>Ready to complete your order?</h3>
+                    </div>
+                    <div class="checkout-layout">
+                        <form id="checkoutForm" class="checkout-form glass-card fade-in-up">
+                            <h4>Customer details</h4>
+                            <div class="form-grid">
+                                <label>
+                                    Full name
+                                    <input type="text" id="customerName" placeholder="T. Sridevi" required />
+                                </label>
+                                <label>
+                                    Email address
+                                    <input type="email" id="customerEmail" placeholder="hello@lavenderluxe.com" required />
+                                </label>
+                                <label>
+                                    Phone number
+                                    <input type="tel" id="customerPhone" placeholder="(555) 123-4567" required />
+                                </label>
+                                <label class="full-width">
+                                    Shipping address
+                                    <input type="text" id="customerAddress" placeholder="123 Lavender Lane, Suite 7" required />
+                                </label>
+                            </div>
+                            <div class="payment-methods">
+                                <h5>Payment method</h5>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="payment" value="Credit Card" checked /> Credit Card</label>
+                                    <label><input type="radio" name="payment" value="PayPal" /> PayPal</label>
+                                    <label><input type="radio" name="payment" value="Afterpay" /> Afterpay</label>
+                                </div>
+                            </div>
+                            <button type="submit" class="button primary full-width">Place Order</button>
+                        </form>
+
+                        <aside class="order-summary glass-card fade-in-up">
+                            <h4>Order summary</h4>
+                            <div id="summaryItems" class="summary-items"></div>
+                            <div class="summary-total">
+                                <span>Total</span>
+                                <span id="summaryTotal">$0.00</span>
+                            </div>
+                        </aside>
+                    </div>
+                </section>
+
+                <section id="contact" class="contact-section">
+                    <div class="section-heading fade-in-up">
+                        <p class="eyebrow">Get in touch</p>
+                        <h3>Questions? Let’s make your shopping experience exceptional.</h3>
+                    </div>
+                    <div class="contact-grid">
+                        <div class="glass-card contact-card fade-in-up">
+                            <h4>Email</h4>
+                            <p>hello@lavenderluxe.com</p>
+                        </div>
+                        <div class="glass-card contact-card fade-in-up">
+                            <h4>Phone</h4>
+                            <p>+1 (555) 432-1987</p>
+                        </div>
+                        <div class="glass-card contact-card fade-in-up">
+                            <h4>Instagram</h4>
+                            <p>@lavender.luxe</p>
+                        </div>
+                        <div class="glass-card contact-card fade-in-up">
+                            <h4>LinkedIn</h4>
+                            <p>linkedin.com/in/tsridevi</p>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="footer">
+                <div class="footer-grid">
+                    <div>
+                        <h4>Lavender Luxe</h4>
+                        <p>Premium feminine style with graceful design and effortless shopping.</p>
+                    </div>
+                    <div>
+                        <h5>Quick links</h5>
+                        <a href="#home">Home</a>
+                        <a href="#shop">Shop</a>
+                        <a href="#checkout">Checkout</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div>
+                        <h5>Follow us</h5>
+                        <div class="social-links">
+                            <span>Instagram</span>
+                            <span>Facebook</span>
+                            <span>Pinterest</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="footer-note">© 2026 Lavender Luxe • Designed and Developed by T. Sridevi</p>
+            </footer>
+
+            <div id="cartDrawer" class="cart-drawer">
+                <div class="drawer-header">
+                    <h4>Your cart</h4>
+                    <button id="closeCart" class="close-btn">✕</button>
+                </div>
+                <div id="cartItems" class="cart-items"></div>
+                <div class="drawer-footer">
+                    <div>
+                        <span>Subtotal</span>
+                        <span id="drawerTotal">$0.00</span>
+                    </div>
+                    <a href="#checkout" class="button primary full-width">Checkout</a>
+                </div>
+            </div>
+
+            <div id="orderSuccess" class="success-popup hidden">
+                <div class="success-card glass-card">
+                    <h3>Order Confirmed!</h3>
+                    <p>Thank you for shopping with Lavender Luxe!</p>
+                    <button id="closeSuccess" class="button secondary">Continue shopping</button>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
+>>>>>>> origin/main
